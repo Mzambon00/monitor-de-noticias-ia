@@ -1,26 +1,36 @@
 # 📰 Monitor de Notícias com IA
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.12-blue.svg" alt="Python">
-  <img src="https://img.shields.io/badge/Django-6.0-green.svg" alt="Django">
-  <img src="https://img.shields.io/badge/API-RESTful-red.svg" alt="API">
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License">
-</p>
-
-## 🎯 Sobre o Projeto
-
-Sistema automatizado para monitoramento de notícias em tempo real, utilizando **web scraping inteligente**, **processamento com IA** e **notificações multi-canal**. Ideal para acompanhar notícias sobre empresas, atletas, ações ou qualquer tópico de interesse.
-
-### ✨ Funcionalidades
-
-| Categoria | Funcionalidades |
-|-----------|----------------|
-| **Coleta** | ✅ RSS Feeds ✅ HTML Scraping ✅ APIs |
-| **IA** | ✅ Resumo automático ✅ Análise de sentimento ✅ Categorização |
-| **Notificações** | ✅ Email ✅ ntfy.sh ✅ Webhooks (SMS/Telegram/WhatsApp) |
-| **API** | ✅ RESTful ✅ Filtros ✅ Paginação |
-| **Admin** | ✅ Dashboard ✅ Gestão de usuários ✅ Logs |
+Sistema automatizado para coletar, processar e notificar notícias em tempo real usando web scraping e inteligência artificial.
 
 ---
 
-## 🏗️ Arquitetura
+## 🚀 Começando
+
+### Pré-requisitos
+
+- Python 3.12+
+- Redis
+- Git
+
+### Instalação
+
+```bash
+# Clone o projeto
+git clone https://github.com/Mzambon00/monitor-de-noticias-ia.git
+cd monitor-de-noticias-ia
+
+# Crie o ambiente virtual
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+venv\Scripts\activate      # Windows
+
+# Instale as dependências
+pip install -r requirements.txt
+
+# Configure o ambiente
+cp .env.example .env
+# Edite o .env com suas configurações
+
+# Execute as migrações
+python manage.py migrate
+python manage.py createsuperuser
